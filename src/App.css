@@ -1,0 +1,217 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap");
+
+:root {
+  /* Primary */
+
+  --Blue100: hsl(225, 100%, 94%);
+  --Blue700: hsl(245, 75%, 52%);
+
+  /* Neutral */
+
+  --Blue50: hsl(225, 100%, 98%);
+  --Gray600: hsl(224, 23%, 55%);
+  --Blue950: hsl(223, 47%, 23%);
+  --Blue950a: hsl(257, 58%, 55%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url(./assets/images/pattern-background-mobile.svg);
+  background-position: top;
+  background-size: contain;
+  background-repeat: no-repeat;
+  font-family: "Red Hat Display", sans-serif;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  background-color: var(--Blue50);
+}
+/* overflow hidden for img */
+.main-container {
+  margin: 0 24px;
+}
+.container {
+  width: 100%;
+  background-color: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 15px var(--Gray600);
+}
+.hero img {
+  width: 100%;
+}
+
+.order h1 {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--Blue950);
+  margin: 28px 0 16px 0;
+}
+.order p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--Gray600);
+  padding: 0 30px;
+  margin: 16px 0 30px 0;
+}
+.plan {
+  align-items: center;
+  background-color: var(--Blue50);
+  margin: 0 24px;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  white-space: nowrap;
+}
+.plan img {
+  width: 48px;
+  height: 48px;
+  margin: 16px;
+  grid-column: 1;
+}
+.col {
+  grid-column: 2;
+}
+.annual {
+  color: var(--Blue950);
+  font-size: 14px;
+  font-weight: 900;
+}
+.price {
+  color: var(--Gray600);
+  font-weight: 500;
+  font-size: 14px;
+}
+.change {
+  background-color: inherit;
+  border: none;
+  color: var(--Blue700);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  margin: 16px 16px 16px 50px;
+  grid-column: 4;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.change:hover {
+  color: var(--Blue950);
+  text-decoration: none;
+}
+.pay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 12px 24px;
+}
+.proceed {
+  background-color: var(--Blue700);
+  border: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 12px 0;
+  height: 48px;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--Blue950);
+  box-shadow: 0px 15px 15px var(--Blue100);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.proceed:hover {
+  background-color: var(--Blue950a);
+}
+.cancel {
+  background-color: inherit;
+  border: none;
+  color: var(--Gray600);
+  font-size: 14px;
+  font-weight: 700;
+  margin: 12px 0 24px 0;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.cancel:hover {
+  color: var(--Blue950);
+  font-weight: 700;
+}
+.attribution {
+  margin-top: 20px;
+  font-size: 13px;
+  text-align: center;
+  color: var(--Blue950);
+}
+.attribution a {
+  color: var(--Blue700);
+  font-weight: 600;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+.attribution a:hover {
+  color: var(--Gray600);
+}
+@media (min-width: 768px) {
+  body {
+    background-image: url(./assets/images/pattern-background-desktop.svg);
+
+    background-position: top;
+    background-repeat: no-repeat;
+  }
+
+  .container {
+    height: 667px;
+    max-width: 450px;
+  }
+  .order h1 {
+    margin: 28px 0 16px 0;
+  }
+  .order p {
+    padding: 0 50px;
+    margin: 16px 0 28px 0;
+  }
+  .plan {
+    margin: 0 48px;
+  }
+  .plan {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    white-space: nowrap;
+  }
+  .plan img {
+    width: 50px;
+    height: 50px;
+    margin: 25px;
+    grid-column: 1;
+  }
+  .col {
+    grid-column: 2;
+  }
+  .change {
+    margin: 25px;
+    grid-column: 4;
+  }
+  .pay {
+    margin: 16px 48px;
+  }
+  .proceed {
+    margin: 16px 0;
+    height: 48px;
+    width: 100%;
+  }
+  .cancel {
+    margin: 16px 0 24px 0;
+  }
+}
+@media (max-width: 340px) {
+  body {
+    scale: 0.8;
+  }
+}
